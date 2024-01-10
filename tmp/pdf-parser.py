@@ -992,6 +992,8 @@ def ConditionalCanonicalize(sIn, nocanonicalizedoutput):
 # http://code.google.com/p/pdfminerr/source/browse/trunk/pdfminer/pdfminer/ascii85.py
 def ASCII85Decode(data):
   import struct
+import utils.transport
+import utils.session
   n = b = 0
   out = b''
   for c in data:
